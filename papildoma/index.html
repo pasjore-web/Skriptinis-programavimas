@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emoji atminties žaidimas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Emoji atminties žaidimas</h1>
+
+  <!-- Informacijos juosta: ėjimų skaitiklis, rastos poros ir mygtukas -->
+  <div class="info">
+    <p>Ėjimai: <span id="moves">0</span></p>
+    <p>Poros: <span id="pairs">0</span> / 8</p>
+    <button id="restart">Iš naujo</button>
+  </div>
+
+  <!-- Čia JavaScript sudės 16 kortelių -->
+  <div id="board" class="board"></div>
+
+  <!-- Pranešimas, kai žaidimas laimėtas -->
+  <p id="message" class="message"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
